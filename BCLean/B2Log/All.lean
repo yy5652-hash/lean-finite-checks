@@ -1,0 +1,13 @@
+import BCLean.B2Log.S000
+import BCLean.B2Log.S001
+import BCLean.B2Log.S002
+import BCLean.B2Log.S003
+import BCLean.B2Log.S004
+import BCLean.B2Log.S005
+
+namespace BC.B2Log
+def last : ℕ := 4784227185514477120880248646746852829569787138923951218442214557108621535431520977397888369613703098807004185129763726331461210356338326501667038615652183978914369374916447040583453537961522537431041
+theorem covered : Covered (logGap) 8461511 last :=
+  (Covered.join (Covered.join (Covered.join (Covered.join (Covered.join S000 S001) S002) S003) S004) S005)
+theorem endpoint : 2^660 ≤ last := by decide +kernel
+end BC.B2Log

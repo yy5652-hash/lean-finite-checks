@@ -1,0 +1,28 @@
+name = "chen_cw_lean"
+version = "0.1.0"
+defaultTargets = ["B5Lean", "BCLean", "B4Lean"]
+
+[leanOptions]
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "B5Lean"
+globs = ["B5Lean.+"]
+
+[[lean_lib]]
+name = "BCLean"
+globs = ["BCLean.+"]
+
+[[lean_lib]]
+name = "B4Numeric"
+precompileLibrary = true
+
+[[lean_lib]]
+name = "B4Lean"
+globs = ["B4Lean.+"]
